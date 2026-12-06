@@ -27,11 +27,11 @@
 ├── books_data.py   # 登録絵本リスト、行事キーワード対応表、読み聞かせ所要時間の目安データ
 └── .env            # 環境変数（Azure OpenAI / OpenAI 接続情報）
 
-起動方法
-1. 必要なパッケージのインストール
+##起動方法
+1. **必要なパッケージのインストール**
 pip install streamlit openai python-dotenv
 
-2. 環境変数の設定
+2. **環境変数の設定**
 .env（または環境変数）に API 接続情報を設定します。未設定でもお手本表示で画面を確認できます。
 
 AZURE_OPENAI_ENDPOINT=https://<your-resource-name>[.openai.azure.com/](https://.openai.azure.com/)
@@ -39,12 +39,11 @@ AZURE_OPENAI_API_KEY=<your-api-key>
 AZURE_OPENAI_API_VERSION=2024-10-21
 AZURE_OPENAI_DEPLOYMENT=<your-deployment-name>
 
-3. アプリの起動
+3. **アプリの起動**
 streamlit run app.py
 
 -PowerShell で streamlit コマンドのパスが見つからないケースがありましたので、環境によっては
-python -m streamlit run app.py
-でも起動できます。
+python -m streamlit run app.py　でも起動できます。
 
 ## ご利用上の注意
 
