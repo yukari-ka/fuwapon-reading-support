@@ -49,8 +49,8 @@ streamlit run app.py
 
 ## デモ動画・画面イメージ
 
-- デモ動画（YouTube）: [ここにYouTubeのURLを貼る]
-- スクリーンショット: `screenshots/` フォルダに格納（または以下に画像を貼る）
+- デモ動画（YouTube）: https://youtu.be/0X2MpNv-bo0
+- スクリーンショット: `screenshots/` 
 
 ## 補足
 
