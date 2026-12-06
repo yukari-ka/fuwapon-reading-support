@@ -26,8 +26,9 @@
 ├── app.py          # Streamlit UI、モード切替、API呼び出し、出力検証・整形ロジック
 ├── books_data.py   # 登録絵本リスト、行事キーワード対応表、読み聞かせ所要時間の目安データ
 └── .env            # 環境変数（Azure OpenAI / OpenAI 接続情報）
+```
 
-##起動方法
+## 起動方法
 1. **必要なパッケージのインストール**
 pip install streamlit openai python-dotenv
 
@@ -53,7 +54,9 @@ python -m streamlit run app.py　でも起動できます。
 ## デモ動画・画面イメージ
 
 - デモ動画（YouTube）: https://youtu.be/0X2MpNv-bo0
-- スクリーンショット: fuwapon_image/
+- スクリーンショット: [fuwapon_image/](fuwapon_image/)
+<img width="1372" height="775" alt="01_fuwapon_beginner_guide" src="https://github.com/user-attachments/assets/d5a1c740-3b43-4c17-b812-3ca18400d3fe" />
+
 
 ## 補足
 
